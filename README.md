@@ -1,5 +1,7 @@
 # Claude Code Expert Escalator
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Failure-aware escalation toolkit for Claude Code. It records repeated tool/test/build failures, rate-limits expert calls, and asks a self-hosted OpenAI-compatible model only when the same problem appears to be stuck.
 
 ## What It Provides
