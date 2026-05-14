@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "expert-escalator": {
+      "command": "node",
+      "args": [
+        "E:/AI/.openclaw/claude-code-expert-escalator/src/mcp-server.js"
+      ],
+      "env": {
+        "EXPERT_BASE_URL": "https://your-model-gateway.example.com/v1",
+        "EXPERT_API_KEY": "replace-me",
+        "EXPERT_MODEL": "your-expert-model-id",
+        "EXPERT_AUTO_CALL": "false",
+        "EXPERT_ESCALATOR_DATA_DIR": "E:/AI/.openclaw/.claude/expert-escalator"
+      }
+    }
+  },
+  "hooks": {
+    "PostToolUseFailure": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "E:/AI/.openclaw/claude-code-expert-escalator/hooks/claude-hook.js"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

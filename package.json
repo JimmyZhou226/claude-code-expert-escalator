@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-expert-escalator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Failure-aware Claude Code MCP escalator for self-hosted OpenAI-compatible expert models.",
+  "bin": {
+    "expert-escalator-mcp": "./src/mcp-server.js",
+    "expert-escalator-hook": "./hooks/claude-hook.js"
+  },
+  "scripts": {
+    "smoke": "node ./src/smoke-test.js",
+    "mcp": "node ./src/mcp-server.js",
+    "hook": "node ./hooks/claude-hook.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

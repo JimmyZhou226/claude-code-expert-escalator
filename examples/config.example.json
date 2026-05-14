@@ -1,0 +1,22 @@
+{
+  "baseURL": "https://your-model-gateway.example.com/v1",
+  "apiKey": "replace-me",
+  "model": "your-expert-model-id",
+  "endpointPath": "/chat/completions",
+  "autoCall": false,
+  "maxTokensTotal": 5000,
+  "maxInputTokens": 3500,
+  "maxOutputTokens": 1500,
+  "minFailuresBeforeEscalation": 3,
+  "cooldownSeconds": 300,
+  "maxCallsPerSession": 3,
+  "maxCallsPerHour": 6,
+  "maxDailyCostUsd": 5,
+  "dedupeWindowMinutes": 30,
+  "priceInputPer1M": 0,
+  "priceOutputPer1M": 0,
+  "redactPatterns": [
+    "(api[_-]?key|token|secret|password)\\s*[:=]\\s*[^\\s,;]+",
+    "sk-[A-Za-z0-9_-]{16,}"
+  ]
+}

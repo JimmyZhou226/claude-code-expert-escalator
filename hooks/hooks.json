@@ -1,0 +1,20 @@
+{
+  "description": "Escalate repeated Claude Code tool failures to a configured expert model with budget controls.",
+  "hooks": {
+    "PostToolUseFailure": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/hooks/claude-hook.js"
+            ],
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}
